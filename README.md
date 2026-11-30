@@ -31,7 +31,7 @@ A análise ética considera desequilíbrio de classes, representatividade, risco
 | Material | Situação |
 | --- | --- |
 | Documento Técnico Final v4.0 | Publicado: [Documento Técnico Final v4.0](docs/documento-final.pdf) |
-| Apresentação final | PDF recebido; publicação em `presentation/apresentacao-final.pdf` pendente |
+| Apresentação final | Publicado: [Apresentação final](presentation/apresentacao-final.pdf) |
 | Documentos anteriores | Preservados; links abaixo |
 | Dados e notebooks | Preservados; links abaixo |
 | Submissão | Link público do repositório no Portal do Aluno |
@@ -62,6 +62,8 @@ StudyTrack_IA/
 │   ├── Declaracao_Uso_IA_TED03.pdf
 │   ├── Declaracao_Uso_IA_TED03.md
 │   └── documento-final.pdf
+├── presentation/
+│   └── apresentacao-final.pdf
 ├── data/
 │   ├── raw/
 │   │   └── DATA.csv
@@ -126,7 +128,7 @@ Esses resultados são limitados pelo tamanho da amostra e pelo desequilíbrio en
 
 ## Situação de publicação
 
-O [Pull Request nº 1](https://github.com/Francisco-alt-coder/StudyTrack_IA/pull/1) foi incorporado à branch principal (`main`) em 02/11/2026. O Documento Técnico final de 21 páginas e a declaração textual da TED 03 estão publicados. O [Documento Técnico Final da TED 04](docs/documento-final.pdf) também está publicado na branch `main`. A execução registrada do notebook é local, não uma execução atestada no Colab. A submissão do link do repositório no Portal do Aluno deve ser feita pelos responsáveis.
+O [Pull Request nº 1](https://github.com/Francisco-alt-coder/StudyTrack_IA/pull/1) foi incorporado à branch principal (`main`) em 02/11/2026. O Documento Técnico final de 21 páginas e a declaração textual da TED 03 estão publicados. O [Documento Técnico Final da TED 04](docs/documento-final.pdf) e a [apresentação final](presentation/apresentacao-final.pdf) estão publicados na branch `main`. A execução registrada do notebook é local, não uma execução atestada no Colab. A submissão do link do repositório no Portal do Aluno deve ser feita pelos responsáveis.
 
 ## Conferência dos requisitos para envio da TED 03
 
@@ -144,6 +146,18 @@ O enunciado da disciplina solicita o Documento Técnico v3.0 acumulativo, os có
 
 O PR nº 1 foi integrado à `main` em 02/11/2026. O repositório é público e o endereço para informar no Portal do Aluno é **https://github.com/Francisco-alt-coder/StudyTrack_IA**.
 
+
+## Conferência dos requisitos da TED 04
+
+| Requisito | Localização |
+| --- | --- |
+| Documento final | [PDF v4.0](docs/documento-final.pdf) |
+| Apresentação final | [Pitch técnico em PDF](presentation/apresentacao-final.pdf) |
+| Dados originais e processados | [data/](data/) |
+| Etapas e códigos | [notebooks/](notebooks/) |
+| Documentos anteriores | [docs/](docs/) |
+
+A estrutura solicitada está publicada. A TED 01 possui um README explicativo por ser documental. A submissão no Portal do Aluno deve ser realizada pela equipe.
 
 ## Continuidade e histórico
 
