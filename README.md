@@ -31,7 +31,7 @@ A análise ética considera desequilíbrio de classes, representatividade, risco
 | Material | Situação |
 | --- | --- |
 | Documento Técnico Final v4.0 | Publicado: [Documento Técnico Final v4.0](docs/documento-final.pdf) |
-| Apresentação final | Pendente de confirmação em `presentation/apresentacao-final.pdf` |
+| Apresentação final | PDF recebido; publicação em `presentation/apresentacao-final.pdf` pendente |
 | Documentos anteriores | Preservados; links abaixo |
 | Dados e notebooks | Preservados; links abaixo |
 | Submissão | Link público do repositório no Portal do Aluno |
@@ -69,6 +69,8 @@ StudyTrack_IA/
 │       ├── dataset_tratado.csv
 │       └── dataset_modelagem.csv
 └── notebooks/
+    ├── TED01/
+    │   └── README.md
     ├── TED02/
     │   └── TED02_limpeza_EDA.ipynb
     └── TED03/
@@ -76,7 +78,7 @@ StudyTrack_IA/
         └── TED03_REPRODUCAO_LOCAL_EXECUTADA.ipynb
 ```
 
-A TED 01 é documental e, por isso, não exige um notebook próprio. As versões antigas dos arquivos permanecem no histórico de commits do Git.
+A TED 01 é documental e não possui notebook próprio. A pasta [notebooks/TED01/](notebooks/TED01/) contém a justificativa e o link para o documento. As versões antigas dos arquivos permanecem no histórico de commits do Git.
 
 ### Dados
 
