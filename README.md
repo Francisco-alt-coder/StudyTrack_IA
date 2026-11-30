@@ -2,7 +2,7 @@
 
 Projeto acadêmico do curso de **Análise e Desenvolvimento de Sistemas (ADS)** do Centro Universitário de Balsas (**UNIBALSAS**). O StudyTrack IA propõe apoiar estudantes no cadastro de disciplinas e atividades, acompanhamento de prazos, calendário e visualização de prioridades.
 
-Este repositório reúne a continuidade da disciplina **Big Data e Ciências de Dados**, preservando as etapas de seleção da base (TED 01), preparação e análise exploratória (TED 02) e modelagem com Machine Learning (TED 03).
+Este repositório reúne a continuidade da disciplina **Big Data e Ciências de Dados**, preservando as etapas de seleção da base (TED 01), preparação e análise exploratória (TED 02) modelagem com Machine Learning (TED 03) e integração dos resultados, ética, LGPD e Data Storytelling (TED 04).
 
 ## Integrantes
 
@@ -13,6 +13,28 @@ Este repositório reúne a continuidade da disciplina **Big Data e Ciências de 
 
 **Professor:** Alex Rogaleski Marques  
 **Período:** 2026.2
+
+## TED 04 — Versão final (v4.0)
+
+Entrega: 01/12/2026 | Valor: 2,0 pontos.
+
+A etapa final consolida as TEDs 01 a 03 e relaciona os achados ao MVP, incluindo ética, privacidade, LGPD, limitações e perspectivas de evolução.
+
+**Narrativa:** problema → dados → preparação → análise → modelagem → resultados → interpretação → responsabilidade → comunicação → evolução.
+
+A base UCI contém 145 registros. O Random Forest obteve 37,93% de acurácia e F1-macro de 0,29 no teste reservado (11/29 acertos). Os resultados são experimentais; não demonstram integração do classificador ao MVP nem melhoria das notas. O tutor generativo e os indicadores descritivos são distintos da modelagem preditiva.
+
+A análise ética considera desequilíbrio de classes, representatividade, riscos de rotulação, minimização de dados, controle de acesso e processamento externo de mensagens. Não há comprovação de conformidade integral com a LGPD nem auditoria de equidade por subgrupos.
+
+### Conferência da entrega final
+
+| Material | Situação |
+| --- | --- |
+| Documento Técnico Final v4.0 | Pendente de publicação em `docs/documento-final.pdf` |
+| Apresentação final | Pendente de confirmação em `presentation/apresentacao-final.pdf` |
+| Documentos anteriores | Preservados; links abaixo |
+| Dados e notebooks | Preservados; links abaixo |
+| Submissão | Link público do repositório no Portal do Aluno |
 
 ## Etapas do projeto de dados
 
@@ -126,4 +148,4 @@ O PR nº 1 foi integrado à `main` em 02/11/2026. O repositório é público e o
 
 ## Continuidade e histórico
 
-Este mesmo repositório reúne as TEDs anteriores e a TED 03. Os dados originais, as versões processadas, os notebooks e os documentos permanecem separados para facilitar reprodução e conferência. Antes de apresentar resultados, confira a versão do notebook, as saídas e o documento técnico correspondente.
+Este mesmo repositório preserva as TEDs anteriores e registra a continuidade da TED 04. Os dados originais, as versões processadas, os notebooks e os documentos permanecem separados para facilitar reprodução e conferência. Antes de apresentar resultados, confira a versão do notebook, as saídas e o documento técnico correspondente.
