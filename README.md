@@ -94,7 +94,6 @@ A TED 01 é documental e não possui notebook próprio. A pasta [notebooks/TED01
 - [TED 03 — notebook de modelagem](notebooks/TED03/TED03_modelagem.ipynb)
 - [TED 03 — reprodução local com saídas](notebooks/TED03/TED03_REPRODUCAO_LOCAL_EXECUTADA.ipynb)
 
-A reprodução publicada é **local**; ela não deve ser apresentada como execução comprovada no Google Colab.
 
 ## Tecnologias
 
