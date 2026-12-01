@@ -26,7 +26,7 @@ A base UCI contém 145 registros. O Random Forest obteve 37,93% de acurácia e F
 
 A análise ética considera desequilíbrio de classes, representatividade, riscos de rotulação, minimização de dados, controle de acesso e processamento externo de mensagens. Não há comprovação de conformidade integral com a LGPD nem auditoria de equidade por subgrupos.
 
-### Conferência da entrega final
+### Tabela Sobre os Trabalhos
 
 | Material | Situação |
 | --- | --- |
